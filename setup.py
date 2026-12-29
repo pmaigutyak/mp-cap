@@ -2,7 +2,7 @@
 from setuptools import setup, find_packages
 
 
-version = '4.0.4'
+version = '4.0.5'
 url = 'https://github.com/pmaigutyak/mp-cap'
 
 

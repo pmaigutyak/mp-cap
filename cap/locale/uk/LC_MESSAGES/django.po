@@ -60,6 +60,10 @@ msgstr "Показати кількість"
 msgid "Clear all filters"
 msgstr "Очистити всі фільтри"
 
+#: cap/templates/admin/search_form.html:8
+msgid "Clear search"
+msgstr "Очистити пошук"
+
 #: cap/templates/admin/index.html:28
 msgid "Recent actions"
 msgstr "Останні дії"

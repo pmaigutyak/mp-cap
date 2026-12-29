@@ -201,3 +201,51 @@ tr:nth-child(odd) {
 #changelist tbody tr:has(.action-select:checked):nth-child(odd) {
     background-color: #ecb866;
 }
+
+
+#changelist-search .searchbar-wrapper {
+    position: relative;
+    display: inline-flex;
+    max-width: 100%;
+    vertical-align: middle;
+}
+
+#toolbar #changelist-search #searchbar {
+    padding-right: 24px;
+}
+
+#searchbar-clear {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 24px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--body-quiet-color);
+    font-size: 1.125rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+#searchbar-clear[hidden] {
+    display: none;
+}
+
+#searchbar-clear:hover,
+#searchbar-clear:focus {
+    color: var(--body-loud-color);
+}
+
+@media (max-width: 1024px) {
+    #changelist-search .searchbar-wrapper {
+        flex: 1 0 auto;
+        align-self: flex-start;
+        margin: 0 10px 0 6px;
+    }
+
+    #toolbar #changelist-search #searchbar {
+        margin: 0;
+    }
+}
